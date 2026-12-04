@@ -64,7 +64,7 @@ jobs:
             * **DwmFlush Synchronization:** Stutter-free, hardware-aligned frame presentation synchronized with Windows DWM.
             * **Dynamic Palette Rotation:** Classic, ultra-smooth fractal color-cycling effects with zero performance overhead.
 
-            <video src="https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029"></video>
+            <video src="https://github.com/user-attachments/assets/64331d12-0a2a-48e9-867d-b12cef9b71cd"></video>
 
           files: |
             Mandelbrot_AVX2.exe

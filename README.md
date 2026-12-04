@@ -14,10 +14,11 @@
 # Mandelbrot GUI Renderer: Perturbation Theory and Bilinear approximation
 
 ```C++
-g_params.center_re_str = "-1.74919762896578937419423768162729211653261585574161734756645570271259437106847945278504682550816934045282325615313706";
-g_params.center_im_str = "-0.0000004253077715244042272585501215924940115095651514128365051648578746521975467051762910002043554114332125868777767";
-g_params.size_str  = "1.34e-113";
+-1.74919762896578937419423768162729211653261585574161734756645570271259437106847945278504682550816934045282325615313706
+-0.0000004253077715244042272585501215924940115095651514128365051648578746521975467051762910002043554114332125868777767
+1.34e-113
 ```
+
 https://github.com/user-attachments/assets/64331d12-0a2a-48e9-867d-b12cef9b71cd
 
 
@@ -43,6 +44,15 @@ stutters and screen tearing.
 processor cores using native C++11 multi-threading.
 * **Manages Coordinates via Local Configuration Files:** Instantly exports your favorite coordinates and scale data to 
 Mandelbrot.txt by pressing Enter, and reloads them instantly via Backspace.
+
+
+```C++
+-0.843233764530751513324611730003844788663891317894291476942
+0.223818041558069959139898295480311440395574821870538878074
+2.66e-52
+```
+
+https://github.com/user-attachments/assets/18951d41-fe96-4edb-8332-93ddfb0a84d0
 
 
 ## Credits & Acknowledgments
@@ -74,14 +84,14 @@ across CPU architectures.
 * **DwmFlush Synchronization:** Stutter-free, hardware-aligned frame presentation synchronized with Windows DWM.
 * **Dynamic Palette Rotation:** Classic, ultra-smooth fractal color-cycling effects with zero performance overhead.
 
+
 ```C++
-if (wp == '5') {
-g_params.center_re_str = "-1.267078059171397835210199054200436920994876769284288837862647";
-g_params.center_im_str = "-0.123788215196292957558264285607075473360968832625384429809391";
-g_params.size_str      = "2.4e-57"; }
+-0.12702288604303376058504940552835636145639339878096842408417373730142
+-0.98728474138900681012772182210671973643707041031463043446236865072278
+6.18e-64
 ```
 
-https://github.com/user-attachments/assets/80efc3d1-2f38-45a3-9baf-e2976f9658ab
+https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
 
 
 ## Arbitrary Precision Arithmetic (Infinite Depth)
@@ -108,6 +118,12 @@ Rendering extreme close-ups no longer requires arbitrary-precision arithmetic fo
 calculating relative deviations (deltas), accelerating frame generation up to 1000x.
 
 
+```C++
+-1.028457781372052547774824579171003431968291180173
+0.361463930751890432883338309925137437795829478445
+1.54e-44
+```
+
 
 ## Dynamic Reference Relocalization (Orbit Re-basing)
 
@@ -126,12 +142,11 @@ branch prediction efficiency and allows the CPU pipeline to execute the core mat
 
 
 ```C++
-if (wp == '4') {
-g_params.center_re_str = "-1.74994586497557459407526067070055710001";
-g_params.center_im_str = "-0.0000000852088539604644334731909824511";
-g_params.size_str      = "7.17e-36"; }
+-0.15442839513456910831154037876308585555456272675929093923317736690951731706018
+-1.03085800899712293654735752953096561393078350295040719413811301714488479775376
+6.69e-70
 ```
-https://github.com/user-attachments/assets/7a75a2c7-e497-4f6e-881f-2bec506f05b3
+
 
 
 ## Bilinear Approximation
@@ -163,14 +178,14 @@ The engine achieves perfect visual smoothness by synchronizing directly with the
 High-speed parallel computing built directly into the language standard. Scales transparently across architectures-delivering 
 flawless 100% CPU utilization whether running on a 4-core laptop or a 128-core high-performance server without external dependencies.
 
+
 ```C++
-if (wp == '8') {
-g_params.center_re_str = "-0.12702288604303376058504940552835636145639339878096842408417373730142";
-g_params.center_im_str = "-0.98728474138900681012772182210671973643707041031463043446236865072278";
-g_params.size_str  = "6.18e-64"; }
+-1.74994586497557459407526067070056751381831316047338915106921726371136286375
+-0.00000008520885396046443347319097254729494707689652166633384350446916846
+2.76e-67
 ```
 
-https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
+
 
 
 ## True 2x2 SSAA: Direct RGB Integration Space
@@ -210,12 +225,11 @@ observation of shifting colors without additional CPU load.
 
 
 ```C++
-if (wp == '6') {
-g_params.center_re_str = "-1.99999543561201124623198345433951143502785679245726844745821388800402678499411681518036306219179273434395557574279985918047221291197081186140687781560831995";
-g_params.center_im_str = "-0.00000000000000000000000026198152173811047783694060060607013913873144250985383083459221663448338433592617272786772587281530484110756597337683912309313885172";
-g_params.size_str      = "1.15e-119"; }
+-1.768734266427178735337849504695613297946494032527666292312769508676679575046087006188446
+-0.002008246336654891835199759666252538248655744929468663849355283252270560968554332442648
+3.6e-82
 ```
-https://github.com/user-attachments/assets/1c2e880b-48cf-43f9-8036-f841b9fb2d25
+
 
 
 ## Controls & Hotkeys
@@ -227,7 +241,7 @@ The application provides intuitive mouse and keyboard controls for exploring the
 
 ### Keyboard Navigation
 * **Default (On Launch):** The program automatically renders a breathtaking, ultra-deep zoom location right away (scale depth ~ $10^{-113}$).
-* **Keys `1` to `8`:** Press any of these keys while running to instantly teleport to one of eight other pre-configured 
+* **Keys `1` to `9`:** Press any of these keys while running to instantly teleport to one of nine other pre-configured 
 scenic locations across the Mandelbrot set.
 *   **UP / DOWN Arrows:** Fine-tuned zoom in/out by a factor of **1.05x**.
 
@@ -241,20 +255,13 @@ The file must contain three numbers separated by a newline:
 *    Ordinate (Center Y coordinate)
 *    Size (Zoom level/Area size)
 
-Example file:
-```C++
--1.758008286774384722
--0.012039512139649579
-7.3e-15
-```
 
 ```C++
-if (wp == '7') {
-g_params.center_re_str = "-0.843233764530751513324611730003844788663891317894291476942";
-g_params.center_im_str = "0.223818041558069959139898295480311440395574821870538878074";
-g_params.size_str  = "2.66e-52"; }
+-1.7684538941684279965672180902693633805524885391481728037381829239312684040868602418851364617696621297501116153932475975042197615101826952900630450552523246829147523794234324149620578050685312315
+-0.001976777233184135822412046752535357155984939730818282953557060957214685953353695374627966510869788729724534731426418901577585510105850055875080404252098443136091208998361862693990596739274884
+5.5e-178
 ```
-https://github.com/user-attachments/assets/18951d41-fe96-4edb-8332-93ddfb0a84d0
+
 
 
 ### Controls & Hotkeys
@@ -264,7 +271,7 @@ https://github.com/user-attachments/assets/18951d41-fe96-4edb-8332-93ddfb0a84d0
 | **Zoom In** | `L-Mouse Click` | Zooms **2x** into the point under cursor. |
 | **Zoom Out** | `R-Mouse Click` | Zooms **2x** out from the center. |
 | **Fine Zoom** | `UP / DOWN` | Precision zoom by a factor of **1.05x**. |
-| **Presets** | `1` - `8` | Jump to 8 iconic fractal locations. |
+| **Presets** | `1` - `9` | Jump to 9 iconic fractal locations. |
 | **Save Loc** | `ENTER` | Exports coordinates to `Mandelbrot.txt`. |
 | **Load Loc** | `BACKSPACE` | Imports coordinates and renders. |
 
@@ -283,10 +290,106 @@ has always existed.
 **[Download Latest Version Windows](https://github.com/Divetoxx/Mandelbrot-2/releases)**
 
 
+```C++
+-1.791959621773670199982760290285134234720014667536718700097404243921192099290972859161932776655100830775456601605748473596722
+-0.000000023312033691689496911167858499844017387094859770101206660096067118261881158755536315752503308095675592884423100285669
+3.44e-119
+```
+
+
+
 ## Gallery on Wikimedia Commons
 
-Explore more high-resolution renders (including the full series from Image #107+,) complete with exact coordinates and C++ source code on **Wikimedia Commons**:
+Explore more high-resolution renders complete with exact coordinates and C++ source code on **Wikimedia Commons**:
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_136.png">
+        <img src=""><br>
+        Mandelbrot Set Image 136
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_135.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Mandelbrot_Set_Image_135.png/250px-Mandelbrot_Set_Image_135.png"><br>
+        Mandelbrot Set Image 135
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_134.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mandelbrot_Set_Image_134.png/250px-Mandelbrot_Set_Image_134.png"><br>
+        Mandelbrot Set Image 134
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_133.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mandelbrot_Set_Image_133.png/250px-Mandelbrot_Set_Image_133.png"><br>
+        Mandelbrot Set Image 133
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_132.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mandelbrot_Set_Image_132.png/250px-Mandelbrot_Set_Image_132.png"><br>
+        Mandelbrot Set Image 132
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_131.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mandelbrot_Set_Image_131.png/250px-Mandelbrot_Set_Image_131.png"><br>
+        Mandelbrot Set Image 131
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_130.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mandelbrot_Set_Image_130.png/250px-Mandelbrot_Set_Image_130.png"><br>
+        Mandelbrot Set Image 130
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_129.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mandelbrot_Set_Image_129.png/250px-Mandelbrot_Set_Image_129.png"><br>
+        Mandelbrot Set Image 129
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_128.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mandelbrot_Set_Image_128.png/250px-Mandelbrot_Set_Image_128.png"><br>
+        Mandelbrot Set Image 128
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_127.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mandelbrot_Set_Image_127.png/250px-Mandelbrot_Set_Image_127.png"><br>
+        Mandelbrot Set Image 127
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_126.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mandelbrot_Set_Image_126.png/250px-Mandelbrot_Set_Image_126.png"><br>
+        Mandelbrot Set Image 126
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_125.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mandelbrot_Set_Image_125.png/250px-Mandelbrot_Set_Image_125.png"><br>
+        Mandelbrot Set Image 125
+      </a>
+    </td>
+  </tr>
+</table>
 <table align="center">
   <tr>
     <td align="center">
@@ -431,10 +534,11 @@ Explore more high-resolution renders (including the full series from Image #107+
 # Графический рендерер Мандельброта с методом возмущений и билинейную аппроксимацию.
 
 ```C++
-g_params.center_re_str = "-1.74919762896578937419423768162729211653261585574161734756645570271259437106847945278504682550816934045282325615313706";
-g_params.center_im_str = "-0.0000004253077715244042272585501215924940115095651514128365051648578746521975467051762910002043554114332125868777767";
-g_params.size_str  = "1.34e-113";
+-1.74919762896578937419423768162729211653261585574161734756645570271259437106847945278504682550816934045282325615313706
+-0.0000004253077715244042272585501215924940115095651514128365051648578746521975467051762910002043554114332125868777767
+1.34e-113
 ```
+
 https://github.com/user-attachments/assets/64331d12-0a2a-48e9-867d-b12cef9b71cd
 
 
@@ -460,6 +564,18 @@ https://github.com/user-attachments/assets/64331d12-0a2a-48e9-867d-b12cef9b71cd
 процессора штатными средствами стандарта C++11.
 * **Управляет координатами через файлы настроек:** Автоматически экспортирует текущие понравившиеся координаты в файл Mandelbrot.txt 
 по нажатию Enter и мгновенно импортирует их обратно по нажатию Backspace.
+
+
+
+```C++
+-0.843233764530751513324611730003844788663891317894291476942
+0.223818041558069959139898295480311440395574821870538878074
+2.66e-52
+```
+
+https://github.com/user-attachments/assets/18951d41-fe96-4edb-8332-93ddfb0a84d0
+
+
 
 
 ## Благодарности и признание авторства (Credits & Acknowledgments)
@@ -494,13 +610,16 @@ double процессора.
 * **Синхронизация через DwmFlush:** Плавный вывод кадров без микрофризов и разрывов, аппаратно синхронизированный с диспетчером окон Windows DWM.
 * **Динамическое вращение палитры:** Классический, невероятно плавный эффект переливающихся цветов фрактала с нулевой нагрузкой на процессор.
 
+
+
 ```C++
-if (wp == '5') {
-g_params.center_re_str = "-1.267078059171397835210199054200436920994876769284288837862647";
-g_params.center_im_str = "-0.123788215196292957558264285607075473360968832625384429809391";
-g_params.size_str      = "2.4e-57"; }
+-0.12702288604303376058504940552835636145639339878096842408417373730142
+-0.98728474138900681012772182210671973643707041031463043446236865072278
+6.18e-64
 ```
-https://github.com/user-attachments/assets/80efc3d1-2f38-45a3-9baf-e2976f9658ab
+
+https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
+
 
 
 ## Безграничная точность (Arbitrary Precision Arithmetic)
@@ -529,6 +648,15 @@ https://github.com/user-attachments/assets/80efc3d1-2f38-45a3-9baf-e2976f9658ab
 что обеспечивает колоссальный выигрыш в производительности и ускоряет генерацию кадра до 1000 раз!
 
 
+
+```C++
+-1.028457781372052547774824579171003431968291180173
+0.361463930751890432883338309925137437795829478445
+1.54e-44
+```
+
+
+
 ## Динамическая релокализация опорной точки (Перебазирование орбиты)
 
 Это предмет особой гордости: движок работает на тех же математических и архитектурных принципах, 
@@ -545,14 +673,15 @@ https://github.com/user-attachments/assets/80efc3d1-2f38-45a3-9baf-e2976f9658ab
 возможно, код повышает эффективность предсказателя ветвлений процессора и позволяет конвейеру CPU выполнять базовые математические 
 расчеты с максимальной пропускной способностью.
 
+
+
 ```C++
-if (wp == '4') {
-g_params.center_re_str = "-1.74994586497557459407526067070055710001";
-g_params.center_im_str = "-0.0000000852088539604644334731909824511";
-g_params.size_str      = "7.17e-36"; }
+-0.15442839513456910831154037876308585555456272675929093923317736690951731706018
+-1.03085800899712293654735752953096561393078350295040719413811301714488479775376
+6.69e-70
 ```
 
-https://github.com/user-attachments/assets/7a75a2c7-e497-4f6e-881f-2bec506f05b3
+
 
 
 ## Билинейная аппроксимация (Bilinear Approximation)
@@ -586,12 +715,11 @@ https://github.com/user-attachments/assets/7a75a2c7-e497-4f6e-881f-2bec506f05b3
 
 
 ```C++
-if (wp == '8') {
-g_params.center_re_str = "-0.12702288604303376058504940552835636145639339878096842408417373730142";
-g_params.center_im_str = "-0.98728474138900681012772182210671973643707041031463043446236865072278";
-g_params.size_str  = "6.18e-64"; }
+-1.74994586497557459407526067070056751381831316047338915106921726371136286375
+-0.00000008520885396046443347319097254729494707689652166633384350446916846
+2.76e-67
 ```
-https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
+
 
 
 ## Истинное сглаживание SSAA 2x2: Прямая интеграция в RGB-пространство
@@ -640,13 +768,12 @@ https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
 
 
 ```C++
-if (wp == '6') {
-g_params.center_re_str = "-1.99999543561201124623198345433951143502785679245726844745821388800402678499411681518036306219179273434395557574279985918047221291197081186140687781560831995";
-g_params.center_im_str = "-0.00000000000000000000000026198152173811047783694060060607013913873144250985383083459221663448338433592617272786772587281530484110756597337683912309313885172";
-g_params.size_str      = "1.15e-119"; }
+-1.768734266427178735337849504695613297946494032527666292312769508676679575046087006188446
+-0.002008246336654891835199759666252538248655744929468663849355283252270560968554332442648
+3.6e-82
 ```
 
-https://github.com/user-attachments/assets/1c2e880b-48cf-43f9-8036-f841b9fb2d25
+
 
 
 ## Управление и горячие клавиши
@@ -657,8 +784,8 @@ https://github.com/user-attachments/assets/1c2e880b-48cf-43f9-8036-f841b9fb2d25
 
 ### Быстрая навигация по фракталу
 * **По умолчанию (при запуске):** Программа автоматически стартует в точке экстремального приближения (глубина порядка $10^{-113}$).
-* **Клавиши `1` - `8`:** Нажмите любую из этих клавиш во время работы программы, чтобы мгновенно переключиться на одну 
-из восьми других предустановленных точек множества Мандельброта.
+* **Клавиши `1` - `9`:** Нажмите любую из этих клавиш во время работы программы, чтобы мгновенно переключиться на одну 
+из девяти других предустановленных точек множества Мандельброта.
 *   VK_UP (Стрелка ВВЕРХ) и VK_DOWN (Стрелка ВНИЗ) - увеличиваем и уменьшаем в 1.05 раза но без точки клика.
 
 
@@ -673,21 +800,13 @@ https://github.com/user-attachments/assets/1c2e880b-48cf-43f9-8036-f841b9fb2d25
 *    Ordinate (Координата Y центра)
 *    Size (Масштаб/Размер области)
 
-Вот так:
-```C++
--1.758008286774384722
--0.012039512139649579
-7.3e-15
-```
+
 
 ```C++
-if (wp == '7') {
-g_params.center_re_str = "-0.843233764530751513324611730003844788663891317894291476942";
-g_params.center_im_str = "0.223818041558069959139898295480311440395574821870538878074";
-g_params.size_str  = "2.66e-52"; }
+-1.7684538941684279965672180902693633805524885391481728037381829239312684040868602418851364617696621297501116153932475975042197615101826952900630450552523246829147523794234324149620578050685312315
+-0.001976777233184135822412046752535357155984939730818282953557060957214685953353695374627966510869788729724534731426418901577585510105850055875080404252098443136091208998361862693990596739274884
+5.5e-178
 ```
-
-https://github.com/user-attachments/assets/18951d41-fe96-4edb-8332-93ddfb0a84d0
 
 
 
@@ -698,7 +817,7 @@ https://github.com/user-attachments/assets/18951d41-fe96-4edb-8332-93ddfb0a84d0
 | **Приблизить** | `ЛКМ` | Увеличение в **2 раза** в точке под курсором мыши. |
 | **Отдалить** | `ПКМ` | Уменьшение в **2 раза** от текущего центра. |
 | **Точный зум** | `Стрелки вверх / вниз` | Плавное изменение масштаба с коэффициентом **1.05x**. |
-| **Пресеты** | Клавиши `1` - `8` | Мгновенный переход к 8 предустановленным локациям. |
+| **Пресеты** | Клавиши `1` - `9` | Мгновенный переход к 9 предустановленным локациям. |
 | **Сохранить** | `ENTER` | Экспорт текущих координат и масштаба в файл `Mandelbrot.txt`. |
 | **Загрузить** | `BACKSPACE` | Импорт координат из файла и мгновенный переход к месту. |
 
@@ -715,14 +834,109 @@ https://github.com/user-attachments/assets/18951d41-fe96-4edb-8332-93ddfb0a84d0
 Это бесконечная математическая структура, которая существовала всегда.
 
 
-
 **[Скачать последнюю версию Windows](https://github.com/Divetoxx/Mandelbrot-2/releases)**
+
+
+```C++
+-1.791959621773670199982760290285134234720014667536718700097404243921192099290972859161932776655100830775456601605748473596722
+-0.000000023312033691689496911167858499844017387094859770101206660096067118261881158755536315752503308095675592884423100285669
+3.44e-119
+```
+
 
 
 ## Галерея на Викискладе (Wikimedia Commons)
 
-Больше рендеров высокого разрешения (включая серию изображений с № 107 и выше), с полными координатами и исходным кодом доступно в коллекции на **Wikimedia Commons**:
+Больше рендеров высокого разрешения с полными координатами и исходным кодом доступно в коллекции на **Wikimedia Commons**:
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_136.png">
+        <img src=""><br>
+        Mandelbrot Set Image 136
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_135.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Mandelbrot_Set_Image_135.png/250px-Mandelbrot_Set_Image_135.png"><br>
+        Mandelbrot Set Image 135
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_134.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mandelbrot_Set_Image_134.png/250px-Mandelbrot_Set_Image_134.png"><br>
+        Mandelbrot Set Image 134
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_133.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mandelbrot_Set_Image_133.png/250px-Mandelbrot_Set_Image_133.png"><br>
+        Mandelbrot Set Image 133
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_132.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mandelbrot_Set_Image_132.png/250px-Mandelbrot_Set_Image_132.png"><br>
+        Mandelbrot Set Image 132
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_131.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mandelbrot_Set_Image_131.png/250px-Mandelbrot_Set_Image_131.png"><br>
+        Mandelbrot Set Image 131
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_130.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mandelbrot_Set_Image_130.png/250px-Mandelbrot_Set_Image_130.png"><br>
+        Mandelbrot Set Image 130
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_129.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mandelbrot_Set_Image_129.png/250px-Mandelbrot_Set_Image_129.png"><br>
+        Mandelbrot Set Image 129
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_128.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mandelbrot_Set_Image_128.png/250px-Mandelbrot_Set_Image_128.png"><br>
+        Mandelbrot Set Image 128
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_127.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mandelbrot_Set_Image_127.png/250px-Mandelbrot_Set_Image_127.png"><br>
+        Mandelbrot Set Image 127
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_126.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mandelbrot_Set_Image_126.png/250px-Mandelbrot_Set_Image_126.png"><br>
+        Mandelbrot Set Image 126
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_Image_125.png">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mandelbrot_Set_Image_125.png/250px-Mandelbrot_Set_Image_125.png"><br>
+        Mandelbrot Set Image 125
+      </a>
+    </td>
+  </tr>
+</table>
 <table align="center">
   <tr>
     <td align="center">
