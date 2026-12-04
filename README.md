@@ -124,6 +124,8 @@ calculating relative deviations (deltas), accelerating frame generation up to 10
 1.54e-44
 ```
 
+https://github.com/user-attachments/assets/b541e3d6-8337-48c7-ab6a-ca8efeaf90e7
+
 
 ## Dynamic Reference Relocalization (Orbit Re-basing)
 
@@ -147,6 +149,7 @@ branch prediction efficiency and allows the CPU pipeline to execute the core mat
 6.69e-70
 ```
 
+https://github.com/user-attachments/assets/3afbf3f9-ae92-4a98-b986-16c651f51c8d
 
 
 ## Bilinear Approximation
@@ -185,7 +188,7 @@ flawless 100% CPU utilization whether running on a 4-core laptop or a 128-core h
 2.76e-67
 ```
 
-
+https://github.com/user-attachments/assets/c2a99bc0-88b4-4aa7-95a8-ea5ee8b7e21c
 
 
 ## True 2x2 SSAA: Direct RGB Integration Space
@@ -230,6 +233,7 @@ observation of shifting colors without additional CPU load.
 3.6e-82
 ```
 
+https://github.com/user-attachments/assets/5da667b3-a27b-449e-b222-253ef36f26b5
 
 
 ## Controls & Hotkeys
@@ -262,6 +266,7 @@ The file must contain three numbers separated by a newline:
 5.5e-178
 ```
 
+https://github.com/user-attachments/assets/23da1e29-ae60-43c1-98de-63ba0c5506da
 
 
 ### Controls & Hotkeys
@@ -296,6 +301,7 @@ has always existed.
 3.44e-119
 ```
 
+https://github.com/user-attachments/assets/f1453dfa-691e-45c8-aeb8-28616c447378
 
 
 ## Gallery on Wikimedia Commons
@@ -655,6 +661,7 @@ https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
 1.54e-44
 ```
 
+https://github.com/user-attachments/assets/b541e3d6-8337-48c7-ab6a-ca8efeaf90e7
 
 
 ## Динамическая релокализация опорной точки (Перебазирование орбиты)
@@ -681,7 +688,7 @@ https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
 6.69e-70
 ```
 
-
+https://github.com/user-attachments/assets/3afbf3f9-ae92-4a98-b986-16c651f51c8d
 
 
 ## Билинейная аппроксимация (Bilinear Approximation)
@@ -720,6 +727,7 @@ https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
 2.76e-67
 ```
 
+https://github.com/user-attachments/assets/c2a99bc0-88b4-4aa7-95a8-ea5ee8b7e21c
 
 
 ## Истинное сглаживание SSAA 2x2: Прямая интеграция в RGB-пространство
@@ -773,7 +781,7 @@ https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
 3.6e-82
 ```
 
-
+https://github.com/user-attachments/assets/5da667b3-a27b-449e-b222-253ef36f26b5
 
 
 ## Управление и горячие клавиши
@@ -808,6 +816,7 @@ https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
 5.5e-178
 ```
 
+https://github.com/user-attachments/assets/23da1e29-ae60-43c1-98de-63ba0c5506da
 
 
 ### Горячие клавиши
@@ -843,6 +852,7 @@ https://github.com/user-attachments/assets/dd3ffb4a-0c68-439b-b120-1398da1de029
 3.44e-119
 ```
 
+https://github.com/user-attachments/assets/f1453dfa-691e-45c8-aeb8-28616c447378
 
 
 ## Галерея на Викискладе (Wikimedia Commons)
